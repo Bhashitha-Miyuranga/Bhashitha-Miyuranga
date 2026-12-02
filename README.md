@@ -11,7 +11,7 @@ IT professional with experience in IT infrastructure, network security, and end-
 
 <ul>
 <li>💼 IT Executive at <b>SLP Group</b></li>
-<li>🎓 Undergraduate at Rajarata University of Sri Lanka</li>
+<li>🎓 B.Sc. (Hons) IS - (RUSL) </li>
 <li>🌍 Providing End-User IT Support for <b>5 Countries</b></li>
 <li>🔐 Experience with <b>FortiGate Firewall Security</b></li>
 <li>🌐 Working with <b>Cisco Meraki Network Systems</b></li>
